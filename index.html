@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pistenblick</title>
+<meta property="og:title" content="Pistenblick">
+<meta property="og:description" content="Pistenblick zeigt Gästen auf dem Pistenpanorama, wo sie gerade sind, und führt sie ans Ziel. Prototyp mit Demo-Daten von Lucien Comment.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://commentlucien-spec.github.io/pistenblick-info/">
+<meta property="og:image" content="https://commentlucien-spec.github.io/pistenblick-info/bilder/vorschau.jpg">
+<meta name="description" content="Pistenblick zeigt Gästen auf dem Pistenpanorama, wo sie gerade sind, und führt sie ans Ziel. Prototyp mit Demo-Daten von Lucien Comment.">
+<meta name="theme-color" content="#1467a8">
+<link rel="icon" href="bilder/icon.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header class="kopf">
+  <a class="marke" href="#oben"><img src="bilder/zeichen.svg" alt="" width="40" height="40">Pistenblick</a>
+  <nav aria-label="Hauptmenü">
+    <a href="#gaeste">Für Gäste</a><a href="#skigebiete">Für Skigebiete</a><a href="#webseite">Ihre Webseite</a><a href="#verwaltung">Verwaltung</a><a href="#ueber">Über mich</a><a class="immer" href="mehr.html">Die Tour</a>
+  </nav>
+  <a class="knopf klein" href="#kontakt">Kontakt</a>
+  <span class="seil" aria-hidden="true"><i></i></span>
+</header>
+
+<main id="inhalt">
+<section class="held" id="oben">
+  <div class="held-text">
+    <h1>Pistenblick</h1>
+    <p class="satz">Pistenblick bringt Ihr Skigebiet aufs Handy: Ihre Gäste sehen auf dem Panorama, wo sie sind, was offen ist und wie sie ans Ziel kommen.</p>
+    <p class="knoepfe">
+      <a class="knopf gelb" href="https://commentlucien-spec.github.io/pistenblick-karte/">Prototyp öffnen</a>
+      <a class="knopf" href="mehr.html">So funktioniert es</a>
+      <a class="knopf rand" href="#kontakt">Termin vereinbaren</a>
+    </p>
+    <p class="hinweis">Prototyp mit Demo-Daten aus dem Testgebiet Meiringen-Hasliberg. Keine offizielle App des Skigebiets.</p>
+  </div>
+  <div class="berg">
+    <picture>
+      <source media="(max-width: 760px)" srcset="bilder/panorama-handy.webp" width="1520" height="1240">
+      <img src="bilder/panorama.webp" width="2400" height="1875" alt="Gezeichnetes Pistenpanorama aus der App mit Pisten, Liften und Restaurants">
+    </picture>
+    <svg class="fahrt breit" viewBox="50 443.3 1450 1132.8" aria-hidden="true"><g class="punkt" transform="translate(108 940)"><circle r="30" class="hof"/><circle r="15" class="ring"/><circle r="9" class="kern"/><path class="tafel"/><text x="44" y="7">Du bist auf Piste 9</text></g></svg>
+    <svg class="fahrt schmal" viewBox="34.9 485.1 1480.6 1207.9" aria-hidden="true"><g class="punkt" transform="translate(108 940)"><circle r="74" class="hof"/><circle r="37" class="ring"/><circle r="22" class="kern"/><path class="tafel"/><text x="108" y="18">Du bist auf Piste 9</text></g></svg>
+    <div class="handy held-handy"><img src="bilder/app-standort.webp" width="780" height="1600" alt="Die App auf dem Handy: gelber Punkt auf dem Panorama, darunter steht Du bist auf Piste 6, blau"></div>
+  </div>
+</section>
+
+<section id="gaeste">
+  <div class="band titelband">
+    <h2>Vom ersten Lift an ortskundig</h2>
+    <div class="lauftext"><p>Ein neues Skigebiet kennenzulernen, braucht Zeit. Welcher Lift führt wohin? Welche Piste ist offen? Und wie kommt man am Nachmittag zurück ins Tal? Die Antworten sind oft verteilt: auf Tafeln, Webseiten und Plänen, die auf dem Handy kaum lesbar sind.</p><p>Pistenblick bringt alles Wichtige an einen Ort. Das Handy ist ohnehin dabei, ein Scan genügt.</p></div>
+  </div>
+  <div class="tafeln">
+    <article class="t1">
+      <h3>Der eigene Standort</h3>
+      <p>Ein gelber Punkt zeigt auf dem Panorama, wo man gerade steht. Darunter steht gross die Piste oder der Lift. Ist das Signal zu schwach, sagt die App das offen.</p>
+      <div class="handy"><img loading="lazy" src="bilder/app-nah.webp" width="780" height="1600" alt="App-Bild: Standort auf Piste 8 beim Hohsträss, nahe herangezoomt"></div>
+    </article>
+    <article class="t2">
+      <h3>Der schnellste Weg</h3>
+      <p>Start und Ziel wählen, und die App zeigt, welche Lifte und Pisten man der Reihe nach nimmt und wie lange es etwa dauert. Auf Wunsch ohne schwarze Pisten.</p>
+      <div class="handy"><img loading="lazy" src="bilder/app-weg.webp" width="780" height="1600" alt="App-Bild: Weg von Meiringen zum Alpen Tower, gelb markiert, mit den Bahnen E, F, G und I"></div>
+    </article>
+    <article class="t3">
+      <h3>Die Restaurants</h3>
+      <p>Jeder Betrieb ist am richtigen Ort eingezeichnet. Antippen, «Weg hierhin» wählen und losfahren. So wird auch die kleine Hütte abseits der Hauptpiste gefunden.</p>
+      <div class="handy"><img loading="lazy" src="bilder/app-restaurant.webp" width="780" height="1600" alt="App-Bild: Restaurant Käserstatt ausgewählt, mit dem Knopf Weg hierhin"></div>
+    </article>
+  </div>
+  <div class="live">
+    <div class="band">
+      <div class="live-text">
+        <h2>Was läuft gerade?</h2>
+        <p class="gross">Der Live-Status zeigt, welche Lifte und Pisten offen sind, direkt auf dem Panorama.</p>
+        <p>Offene Strecken sind farbig, geschlossene gestrichelt. Die Wegsuche führt nur über Strecken, die offen sind. So steht niemand vor einem geschlossenen Lift.</p>
+      </div>
+      <div class="brett" role="img" aria-label="Beispiel: Anzeigetafel und Panorama zeigen, wie am Morgen ein Lift nach dem anderen öffnet">
+        <div class="brett-tafel" aria-hidden="true">
+          <p class="uhr"><strong id="l-uhr">09:15</strong><span id="l-zahl">21 von 23 Pisten offen</span></p>
+          <ul id="l-liste"></ul>
+        </div>
+        <div class="brett-karte" aria-hidden="true"><img loading="lazy" src="bilder/gebiet.webp" width="1785" height="1530" alt=""><svg id="l-karte" viewBox="50 690 1050 900" preserveAspectRatio="xMidYMid slice"></svg></div>
+      </div>
+    </div>
+  </div>
+  <div class="treffen">
+    <div class="band">
+      <div class="treff-karte" role="img" aria-label="Beispiel: Anna, Ben und Du fahren von drei Seiten zum Treffpunkt auf der Mägisalp"><img loading="lazy" src="bilder/treffen.webp" width="1600" height="1280" alt=""><svg id="t-netz" viewBox="330 700 800 640" preserveAspectRatio="xMidYMid slice"></svg><svg id="t-leute" viewBox="330 700 800 640" preserveAspectRatio="xMidYMid slice"></svg></div>
+      <div class="live-text">
+        <h2>Wo treffen wir uns?</h2>
+        <p class="gross">Freunde und Familie sehen sich auf demselben Panorama und finden ohne Telefonieren zusammen.</p>
+        <ul id="t-liste" aria-hidden="true"></ul>
+        <p>Jeder entscheidet selbst, mit wem und wie lange er seinen Standort teilt. Danach endet das Teilen von allein.</p>
+      </div>
+    </div>
+  </div>
+  <p class="fuss beispiel">Im Prototyp laufen Live-Status und geteilte Standorte mit Beispieldaten. Für Ihr Gebiet richte ich beides mit echten Daten ein.</p>
+  <div class="offline">
+    <div class="band">
+      <svg viewBox="0 0 120 100" aria-hidden="true"><path d="M12 88V68M36 88V52M60 88V36M84 88V20M108 88V4"/><path class="strich" d="M8 8 112 96"/></svg>
+      <div>
+        <h3>Geht auch ohne Empfang</h3>
+        <p>Einmal mit Empfang öffnen, zum Beispiel an der Talstation. Danach sind Panorama, Pisten und Wegsuche auf dem Handy gespeichert. Der Standort kommt vom GPS, und das braucht kein Mobilfunknetz.</p>
+      </div>
+      <p class="privat"><strong>Der Standort gehört dem Gast.</strong> Er bleibt auf dem Handy, ausser der Gast teilt ihn selbst.</p>
+    </div>
+  </div>
+</section>
+
+<section class="weiter">
+  <a href="mehr.html">
+    <div class="weiter-bild" aria-hidden="true"><img loading="lazy" src="bilder/tour.webp" width="2520" height="1400" alt=""><svg id="vorschau" viewBox="0 560 1800 1000" preserveAspectRatio="xMidYMid slice"></svg></div>
+    <div class="weiter-text">
+      <h2>Fahren Sie mit</h2>
+      <p>Begleiten Sie einen Gast von der Talstation bis zur letzten Abfahrt. Sie scrollen, das Panorama fährt mit.</p>
+      <span class="knopf gelb">Tour starten</span>
+    </div>
+  </a>
+</section>
+
+<section id="skigebiete" class="gebiet">
+  <div class="band">
+    <div class="gebiet-text">
+      <h2>Für Ihr Skigebiet genügt ein QR-Code</h2>
+      <p class="gross">Ihre Pistentafeln stehen schon am richtigen Ort. Mit einem QR-Code darauf nimmt der Gast den Plan einfach mit, statt ihn abzufotografieren.</p>
+      <dl>
+        <div><dt>Kein Download</dt><dd>Pistenblick läuft im Browser. Kein App-Store, kein Konto, kein Passwort. Wer möchte, legt die Seite als Symbol auf den Startbildschirm.</dd></div>
+        <div><dt>Ein Plan, der aufs Handy passt</dt><dd>Zoomen statt Handy drehen: In der Übersicht steht nur das Wichtigste. Je näher man geht, desto mehr Pistennummern, Lifte und Orte erscheinen.</dd></div>
+        <div><dt>Immer der aktuelle Stand</dt><dd>Was Sie ändern, sehen die Gäste beim nächsten Öffnen mit Empfang. Nichts muss neu gedruckt oder verteilt werden.</dd></div>
+      </dl>
+    </div>
+    <figure>
+      <div class="schild">
+        <div class="schild-kopf"><img src="bilder/zeichen.svg" alt="" width="64" height="64"><span>Wo bist du?</span></div>
+        <div class="qr-feld"><img class="qr" src="bilder/qr.svg" width="260" height="260" alt="QR-Code, der den Prototyp öffnet"></div>
+        <p>Scannen und losfahren</p>
+      </div>
+      <figcaption>Beispiel für ein Schild. Der Code funktioniert, er öffnet den Prototyp.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="webseite" class="einbau">
+  <div class="band">
+    <div class="titelband2">
+      <h2>Direkt auf Ihrer eigenen Webseite</h2>
+      <p class="gross">Der Pistenplan gehört zu dem, was Gäste vor und während des Skitags suchen. Mit Pistenblick finden sie ihn bei Ihnen, gleich neben Tickets, Webcams und Restaurants.</p>
+    </div>
+    <div class="wahl" role="group" aria-label="Variante wählen">
+      <button type="button" aria-pressed="true" data-art="teil">In Ihre Seite eingebaut</button>
+      <button type="button" aria-pressed="false" data-art="ganz">Als eigene Seite</button>
+    </div>
+    <div class="fenster" data-art="teil" role="img" aria-label="Beispiel einer Skigebiets-Webseite mit eingebautem Pistenblick">
+      <div class="leiste" aria-hidden="true"><i></i><i></i><i></i><span>Ihre Webadresse</span></div>
+      <div class="menue" aria-hidden="true"><b>Ihr Logo</b><span>Tickets</span><span class="jetzt">Pistenplan</span><span>Webcams</span><span>Gastronomie</span></div>
+      <div class="inhalt" aria-hidden="true">
+        <div class="app-teil"><strong>Wo bist du?</strong><span>Tippe auf eine Piste oder einen Lift.</span><em>Standort anzeigen</em></div>
+        <div class="fenster-karte"><img loading="lazy" src="bilder/gebiet.webp" width="1785" height="1530" alt=""><svg id="e-netz" viewBox="50 690 1050 900" preserveAspectRatio="xMidYMid slice"></svg><svg viewBox="50 690 1050 900" preserveAspectRatio="xMidYMid slice"><g class="punkt" transform="translate(108 940)"><circle r="34" class="hof"/><circle r="17" class="ring"/><circle r="10" class="kern"/><path class="tafel"/><text x="50" y="8">Du bist auf Piste 9</text></g></svg></div>
+        <div class="angebote"><p class="g1"><strong>Tageskarten</strong>Online kaufen</p><p class="g2"><strong>Webcams</strong>Blick auf den Berg</p><p class="g3"><strong>Restaurants</strong>Tisch reservieren</p></div>
+      </div>
+    </div>
+    <div class="varianten" aria-live="polite">
+      <p data-art="teil"><strong>Ihre Angebote bleiben im Blick.</strong> Pistenblick erscheint als Teil einer bestehenden Seite, in Ihren Farben. Wer den Pistenplan öffnet, sieht auch, was Sie sonst zu bieten haben.</p>
+      <p data-art="ganz" hidden><strong>Der ganze Bildschirm für den Berg.</strong> Pistenblick läuft unter Ihrer eigenen Adresse, mit Ihrem Menü und Ihren Links. Diese Variante funktioniert auch ohne Empfang und passt ideal zum QR-Code auf der Piste.</p>
+    </div>
+    <dl class="drei">
+      <div><dt>Mehr Besuche bei Ihnen</dt><dd>Jeder Blick auf den Pistenplan führt auf Ihre Webseite statt zu einem fremden Anbieter.</dd></div>
+      <div><dt>Wenig Aufwand</dt><dd>Ihre Webseite bleibt, wie sie ist. Den Einbau kläre ich direkt mit den Leuten, die sie betreuen.</dd></div>
+      <div><dt>Beides möglich</dt><dd>Eingebaut für die Planung zu Hause, als eigene Seite für unterwegs. Der Pistenstatus ist überall derselbe.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="verwaltung" class="verwaltung">
+  <div class="band">
+    <div class="titelband2">
+      <h2>Sie bestimmen, was Ihre Gäste sehen</h2>
+      <p class="gross">Zu Ihrem Pistenblick gehört ein eigener Verwaltungsbereich. Am Morgen tragen Sie mit wenigen Klicks ein, was offen ist. Technisches Wissen brauchen Sie dafür nicht.</p>
+    </div>
+    <div class="pult">
+      <form class="pult-links" onsubmit="return false">
+        <h3>Heute im Gebiet</h3>
+        <fieldset><legend>Lifte</legend><div id="v-lifte"></div></fieldset>
+        <fieldset><legend>Pisten</legend><div id="v-pisten"></div></fieldset>
+        <fieldset><legend>Lawinengefahr</legend><div id="v-stufen"></div></fieldset>
+        <label for="v-text">Hinweis für Ihre Gäste</label>
+        <input id="v-text" type="text" maxlength="70" value="Starker Wind auf den Gipfeln, bitte warm anziehen" autocomplete="off">
+      </form>
+      <div class="pult-rechts">
+        <div class="pult-kopf"><p><strong id="v-zahl-l"></strong> Liften offen</p><p><strong id="v-zahl-p"></strong> Pisten offen</p><p id="v-gefahr"></p></div>
+        <svg id="v-karte" viewBox="60 640 1300 1150" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Panorama, das die Änderungen sofort zeigt"><image href="bilder/panorama.svg" width="1800" height="2280"/></svg>
+        <p id="v-hinweis" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="fuss">Vorschau zum Ausprobieren mit Beispieldaten. Klicken Sie auf Lifte und Pisten, es wird nichts gespeichert. Den fertigen Bereich gestalte ich mit Ihnen zusammen.</p>
+    <dl class="drei">
+      <div><dt>Täglich anpassen</dt><dd>Pisten und Lifte öffnen oder schliessen, Warnungen und Hinweise schreiben.</dd></div>
+      <div><dt>Persönlich eingeführt</dt><dd>Ich zeige Ihnen und Ihrem Team alles, bis jeder Handgriff sitzt.</dd></div>
+      <div><dt>Neue Pisten</dt><dd>Kommt eine Piste oder ein Lift dazu, senden Sie mir die Daten. Ich passe das Panorama für Sie an.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band ablauf">
+  <h2>Ganz auf Ihr Gebiet angepasst</h2>
+  <p class="gross">Kein Skigebiet ist wie das andere. Darum entsteht Ihr Pistenblick im direkten Austausch: 1:1&#8209;Betreuung vom ersten Gespräch bis zum laufenden Betrieb.</p>
+  <ol>
+    <li><h3>Termin</h3><p>Ich zeige Ihnen Pistenblick live und beantworte Ihre Fragen. Unverbindlich, vor Ort oder online.</p></li>
+    <li><h3>Ihre Wünsche</h3><p>Sie kennen Ihre Gäste am besten. Gemeinsam legen wir fest, welche Funktionen und Inhalte Ihr Gebiet braucht.</p></li>
+    <li><h3>Ihr Pistenblick</h3><p>Panorama, Farben und Funktionen werden auf Ihr Gebiet abgestimmt, vor Ort geprüft und Ihrem Team übergeben.</p></li>
+  </ol>
+</section>
+
+
+<section id="ueber" class="ueber">
+  <div class="band">
+    <img class="foto" src="bilder/lucien.webp" width="870" height="870" alt="Porträt von Lucien Comment">
+    <div>
+      <h2>Lucien Comment</h2>
+      <p class="rolle">Gründer von Pistenblick</p>
+      <p class="gross">Ich möchte, dass sich jeder Gast im Skigebiet vom ersten Moment an zurechtfindet.</p>
+      <p>Skifahren begleitet mich seit meiner Kindheit, und ich entdecke jeden Winter gerne neue Gebiete. Dabei ist mir aufgefallen, wie viel Potenzial im digitalen Pistenplan steckt: Fast jeder Gast hat ein Handy in der Tasche, doch der Plan darauf ist oft nur ein Bild.</p>
+      <p>Daraus ist Pistenblick entstanden: ein Panorama, das mitdenkt, den Weg zeigt und zum Skigebiet passt. Ich lebe im Kanton Basel-Landschaft und begleite jedes Projekt persönlich.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="kontakt">
+  <div class="band">
+    <h2>Schauen wir es zusammen an</h2>
+    <p class="gross">Eine kurze Nachricht mit Ihrem Skigebiet und zwei, drei möglichen Terminen genügt. Ich melde mich persönlich bei Ihnen.</p>
+    <a class="mail" href="mailto:pistenblick@outlook.com?subject=Termin%20Pistenblick">pistenblick@<wbr>outlook.com</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="band">
+    <div><h3>Quellen</h3><p>Pisten, Lifte, Gebäude und Restaurants: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> (ODbL). Höhen und Geländeform: © <a href="https://www.swisstopo.admin.ch/de">swisstopo</a>. Das Panorama ist selbst gezeichnet.</p></div>
+    <div><h3>Datenschutz</h3><p>Diese Seite nutzt kein Tracking und keine Cookies. Schriften und Bilder liegen auf der Seite selbst. Sie wird bei GitHub Pages gehostet. GitHub speichert dabei aus Sicherheitsgründen die IP-Adresse der Besucher.</p></div>
+    <div><h3>Prototyp</h3><p>Pistenblick ist ein Projekt von Lucien Comment. Der Prototyp nutzt Demo-Daten aus dem Testgebiet Meiringen-Hasliberg. Das Skigebiet ist nicht beteiligt. Auf der Piste gelten immer die Schilder und Sperrungen vor Ort.</p></div>
+  </div>
+</footer>
+<script src="daten.js"></script>
+<script src="bewegt.js"></script>
+</body>
+</html>
